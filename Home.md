@@ -1,0 +1,3 @@
+# Proyecto Aplicación Móvil MiObservador
+
+El Proyecto está dirigido a la ciudadanía en general de **Córdoba Capital**, con una metodología de recolección de datos colectiva y colaborativa, ya que cualquier usuario podrá interactuar con la aplicación enviando desde ahí un reporte sobre inconvenientes luego de activar su localización en el móvil. Por otro lado, los usuarios registrados podrán recibir una notificación de alerta con información del lugar donde ocurre la problemática reportada. El objetivo es informar en tiempo real la situación o estado de las calles ya sea por cortes de reparación, incidentes de tránsito, manifestaciones, etc.
